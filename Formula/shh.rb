@@ -3,8 +3,8 @@ class Shh < Formula
 
   desc "Silence your Mac, app by app"
   homepage "https://github.com/alexpriest/shhhhhh"
-  url "https://files.pythonhosted.org/packages/de/30/7dfb3e7a3dbbc0647ea99ee6642c883f9091e908ba05921993ef57207200/shhhhhh-0.1.0.tar.gz"
-  sha256 "bb3247c97705a5de452f1259b36d6c323a276174dec0b0def3a58c9128ea1d3d"
+  url "https://files.pythonhosted.org/packages/source/s/shhhhhh/shhhhhh-0.1.1.tar.gz"
+  sha256 "b7e2f83137b67cf581769267f52b0c2e7d3eea473ab00ed9a244e0ad74e8e13f"
   license "MIT"
 
   depends_on :macos
