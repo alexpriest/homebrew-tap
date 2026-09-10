@@ -3,7 +3,7 @@ class Shh < Formula
 
   desc "Silence your Mac, app by app"
   homepage "https://github.com/alexpriest/shhhhhh"
-  url "https://files.pythonhosted.org/packages/source/s/shhhhhh/shhhhhh-0.2.0.tar.gz"
+  url "https://files.pythonhosted.org/packages/17/c5/5ec0ed8ac17de83ac94fc8a7ff41287a65aa7d0f694680a5c70bf66ee0eb/shhhhhh-0.2.0.tar.gz"
   sha256 "3e6aeeff87a9dd5a90d148745e3fc7791126b333ba13ba2269314f3ece75261d"
   license "MIT"
 
@@ -55,7 +55,7 @@ class Shh < Formula
     sha256 "3f106a9fbc73e39dd266c9712432087de78a6d644084c7c241d6a25c3169115b"
   end
 
-  resource "typing_extensions" do
+  resource "typing-extensions" do
     url "https://files.pythonhosted.org/packages/72/94/1a15dd82efb362ac84269196e94cf00f187f7ed21c242792a923cdb1c61f/typing_extensions-4.15.0.tar.gz"
     sha256 "0cea48d173cc12fa28ecabc3b837ea3cf6f38c6d1136f85cbaaf598984861466"
   end
